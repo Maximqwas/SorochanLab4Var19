@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="SorochanLab4Var19.MainPage">
+
+    <ScrollView>
+        <StackLayout Orientation="Vertical" Spacing="20" Padding="10">
+
+            <StackLayout Orientation="Vertical"
+                         HorizontalOptions="Center"
+                         VerticalOptions="Center"
+                         Spacing="10">
+                
+                <Label Text="Прізвище: Сорочан Максим&#x0a;Лабораторна робота №4&#x0a;Варіант 19"
+                       BackgroundColor="LightBlue"
+                       TextColor="Green"
+                       HorizontalTextAlignment="Center"
+                       VerticalTextAlignment="Center"
+                       FontSize="16"/>
+                
+                <Frame BackgroundColor="Yellow"
+                       HeightRequest="200"
+                       WidthRequest="200"
+                       CornerRadius="0">
+                    <Image Source="sverhnovaya.jpeg" Aspect="Fill"/>
+                </Frame>
+            </StackLayout>
+
+            <StackLayout Orientation="Vertical"
+                         HorizontalOptions="End"
+                         VerticalOptions="End"
+                         Spacing="10">
+                
+                <Frame BackgroundColor="Yellow"
+                       HeightRequest="200"
+                       WidthRequest="200"
+                       CornerRadius="0">
+                    <Image Source="https://naked-science.ru/wp-content/uploads/2018/02/field_image_62167389.jpg"
+                           Aspect="AspectFit"/>
+                </Frame>
+            </StackLayout>
+
+            <StackLayout Orientation="Vertical"
+                         HorizontalOptions="Start"
+                         VerticalOptions="Start"
+                         Spacing="10">
+
+                <Frame BackgroundColor="Yellow"
+                       HeightRequest="200"
+                       WidthRequest="200"
+                       CornerRadius="0">
+                    <Image Source="SorochanLab4Var19.3Iatlas.jpg"
+                           Aspect="AspectFill"/>
+                </Frame>
+            </StackLayout>
+
+        </StackLayout>
+    </ScrollView>
+
+</ContentPage>
